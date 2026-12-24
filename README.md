@@ -21,9 +21,6 @@ Why Use the Browser Edition? Running Morphs MasterSuite21 runs directly in your 
 
 ---
 
-The $35 is an introductory price, it will be $45 from 1 January 2027.
-https://payhip.com/b/JXLIN
-
 ### *21 Air-Gapped Power Tools. 1 Single Master Key. 100% Private & Offline.*
 
 **Morphs MasterSuite 21** brings together the entire flagship Morphs Creations mobile ecosystem into a single, high-performance workstation. Instead of juggling dozens of separate files or activations, MasterSuite gives you instant, edge-to-edge access to **18 commercial power utilities + 3 built-in creative tools** through a unified offline hub.
@@ -92,6 +89,9 @@ Forget activating 18 separate tools. MasterSuite features an internal cryptograp
 * **In-Memory Master Factory Reset:** Purge all stored tools, keys, and session data in RAM instantly without page reload.
 
 ---
+
+The $35 is an introductory price, it will be $45 from 1 January 2027.
+https://payhip.com/b/JXLIN
 
 ## 📥 What You Receive
 * `MasterSuite21_updated.html` — The complete, self-contained workstation file with all 21 apps in HTML format.
