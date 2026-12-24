@@ -1,5 +1,18 @@
 <img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/06cd0a6a-ce91-4279-a946-bfa536594b23" />
 
+Quick Start Guide
+
+Extract the Archive: Extract all html files into a single folder on your device.
+
+Launch the Suite: Double-click and open morphs_Mastersuite21.html in your web browser.
+Load the Utilities: Click the second dropdown menu and select all the required HTML tool files.
+
+All the tools will now load into the workspace.
+
+Activate Your License: Click Activate to purchase a license or enter your existing product key, this single activation unlocks all the tools at once. 
+
+Why Use the Browser Edition? Running Morphs MasterSuite21 runs directly in your browser giving you full folder-mode access, allowing you to load and process entire directories at once. (In contrast, the standalone APK version only supports loading single files or .zip archives.)
+
 # 🐉 Morphs MasterSuite 21 — The Unified Mobile Workstation
 
 ### *21 Air-Gapped Power Tools. 1 Single Master Key. 100% Private & Offline.*
