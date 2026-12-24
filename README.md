@@ -1,8 +1,7 @@
 <img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/06cd0a6a-ce91-4279-a946-bfa536594b23" />
-
-The $35 is an introductory price, it will be $45 from 1 January 2027.
-https://payhip.com/b/JXLIN
-
+---
+# 🐉 Morphs MasterSuite 21 — The Unified Mobile Workstation
+---
 Quick Start Guide
 
 Extract the Archive: Extract all html files into a single folder on your device.
@@ -16,7 +15,10 @@ Activate Your License: Click Activate to purchase a license or enter your existi
 
 Why Use the Browser Edition? Running Morphs MasterSuite21 runs directly in your browser giving you full folder-mode access, allowing you to load and process entire directories at once. (In contrast, the standalone APK version only supports loading single files or .zip archives.)
 
-# 🐉 Morphs MasterSuite 21 — The Unified Mobile Workstation
+---
+
+The $35 is an introductory price, it will be $45 from 1 January 2027.
+https://payhip.com/b/JXLIN
 
 ### *21 Air-Gapped Power Tools. 1 Single Master Key. 100% Private & Offline.*
 
